@@ -1,0 +1,11 @@
+<html>
+<head>
+	<title> Classwork_def</title>
+</head>
+<body>
+	<h2>PYTHON</h2>
+	<p><b>Python</b> is a high-level, interpreted, object-oriented programming language known for its simple and readable syntax.</p>
+	<h2>DJANGO</h2>
+	<p><b>Django<b> is a high-level Python web framework used to develop secure and scalable web applications quickly.</p>
+</body>
+</html>
